@@ -4,6 +4,7 @@ title: "Nvidia Reinstates Jensen Huang as CEO"
 description: "Nvidia board members unanimously reinstate Jensen Huang as CEO following his brief resignation, causing company shares to rebound by thirty-one percent."
 date: 2026-11-24
 categories: [news]
+youtube_id: Fn4PgHQxLRU
 ---
 
 Nvidia's board unanimously voted to reinstate Jensen Huang as CEO, effective immediately following a series of discussions and meetings. Huang had previously resigned on November 13 following reports regarding extramarital affairs, including one with an alleged Chinese spy.
