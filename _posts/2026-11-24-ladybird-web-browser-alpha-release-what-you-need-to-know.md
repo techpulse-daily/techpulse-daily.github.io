@@ -4,6 +4,7 @@ title: "Ladybird Web Browser Alpha Release: What You Need to Know"
 description: "The independent Ladybird browser reaches alpha with builds for macOS and Linux, featuring its own rendering engine and developer testing tools."
 date: 2026-11-24
 categories: [news]
+youtube_id: l9PgM6JvlFQ
 ---
 
 The Ladybird web browser has reached the alpha stage. It is now available for download on macOS and Linux.
