@@ -4,6 +4,7 @@ title: "Anthropic Lattice Cryptography Quantum Attack Analysis"
 description: "Examine Anthropic's new quantum quasi-polynomial-time algorithm for module-lattice problems and its practical impact on NIST post-quantum standards."
 date: 2026-12-01
 categories: [news]
+youtube_id: 8x7yGZjU5r4
 ---
 
 On November 16th, Anthropic shared a collection of mathematical results regarding lattice cryptography with several parties. The findings detail a quantum, quasi-polynomial-time algorithm for attacking certain module-lattice problems alongside no improvement in classical attacks on mainstream lattice cryptosystems.
