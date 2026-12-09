@@ -4,6 +4,7 @@ title: "Amazon Ergo: Open-Weights Enterprise Reasoning Model"
 description: "Explore Amazon Ergo, a fast open-weights agentic reasoning model that automates software development tasks at lower cost and higher speed."
 date: 2026-12-02
 categories: [news]
+youtube_id: MhkprQVzl-4
 ---
 
 Amazon introduced Amazon Ergo, a new agentic reasoning model built for enterprise agent and software development work. The model is released as a fully open-weights offering.
