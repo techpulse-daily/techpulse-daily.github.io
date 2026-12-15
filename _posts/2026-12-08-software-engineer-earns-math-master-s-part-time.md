@@ -4,6 +4,7 @@ title: "Software Engineer Earns Math Master's Part-Time"
 description: "Discover how a software engineer completed a part-time mathematics master's degree over six years while working, detailing the curriculum and study path."
 date: 2026-12-08
 categories: [news]
+youtube_id: 0k5q_xSBX-k
 ---
 
 The author posted on Hacker News that after six years of part‑time study, they earned a Master’s in Mathematics with Distinction from the Open University and shared a blog summarizing the topics they covered.
