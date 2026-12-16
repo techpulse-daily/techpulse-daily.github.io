@@ -4,6 +4,7 @@ title: "Nano Banana 3: Google DeepMind Image Editing Model"
 description: "Explore Google DeepMind Nano Banana 3 features, including precise object isolation, editable layer separation, 4K upscaling, and C2PA credentials."
 date: 2026-12-09
 categories: [news]
+youtube_id: oitcP2pcTos
 ---
 
 Google DeepMind announced the release of Nano Banana 3, its new image model designed for precise creative control and editing. The model is rolling out globally starting December 8, 2026, across tools like the Gemini app, Google AI Studio, Adobe, Figma, and the Gemini API.
