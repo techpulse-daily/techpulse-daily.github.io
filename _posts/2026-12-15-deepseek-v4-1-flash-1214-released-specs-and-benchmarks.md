@@ -4,6 +4,7 @@ title: "DeepSeek-V4.1-Flash-1214 Released: Specs and Benchmarks"
 description: "Explore DeepSeek-V4.1-Flash-1214, featuring parallel tool calls, an 83.3 OSWorld V2.1 score, and updated API endpoints with unchanged pricing."
 date: 2026-12-15
 categories: [news]
+youtube_id: IAOVKr71Pig
 ---
 
 DeepSeek has released its latest model version, DeepSeek-V4.1-Flash-1214, following joint training via NVIDIA GPUs and Ascend 950DT. Official web interfaces, mobile apps, and API access endpoints have been updated to use the new model while keeping pricing and call methods unchanged.
