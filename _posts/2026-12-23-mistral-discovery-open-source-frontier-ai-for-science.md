@@ -4,6 +4,7 @@ title: "Mistral Discovery: Open-Source Frontier AI for Science"
 description: "Mistral Discovery launches an open-weight AI research initiative to bring frontier-level scientific reasoning and simulation to affordable hardware."
 date: 2026-12-23
 categories: [news]
+youtube_id: YrpdwXOdp9s
 ---
 
 Mistral AI has launched Mistral Discovery, a dedicated research team focused on advancing open, sovereign AI models for scientific applications. The team is building novel physical simulation methods and improving the scientific reasoning capabilities of Mistral's open-weight models.
