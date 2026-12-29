@@ -4,18 +4,19 @@ title: "Why Full Table Scans Happen Even with an Index"
 description: "Learn why databases perform full table scans despite having an index when queries use leading wildcards or wrap columns in SQL functions."
 date: 2026-12-24
 categories: [evergreen]
+youtube_id: ZDzJWrJk7w8
 ---
 
-A phone book is useless when you need to find every name ending in son. This is why databases run a full table scan, reading every row from disk, even when a fast index exists.
+A phone book is useless when you need to find every name ending in son.
 
-## How Indexes Organize Data
+## How indexes organize data
 
-An index is a pre-sorted lookup copy of your table that organizes data from the very first character, much like alphabetical pages in a book. When your code queries for a pattern at the end of a text string, that sorted order provides no shortcut. Because the index is sorted from left to right, endings skip the index shortcut completely.
+An index is a pre-sorted lookup copy of your table that organizes data from the very first character, much like alphabetical pages in a book. This left-to-right sorting works efficiently for prefix searches and exact matches. However, when your code queries for a pattern at the end of a text string, that sorted order provides no shortcut. Endings skip the index shortcut entirely.
 
-## The Query Planner and SQL Functions
+## Why the query planner falls back to sequential scans
 
-The query planner, which is the internal system picking execution strategies, abandons the index and inspects ten million rows one by one when faced with this pattern. The exact same bottleneck happens when you wrap an indexed column inside a SQL function during your search, because modifying the column data prevents the database from using the pre-sorted index structure.
+The query planner is the internal system responsible for picking execution strategies. When it encounters a query that cannot use the sorted index structure, it abandons the index. Instead, the database runs a full table scan, reading every row from disk and inspecting ten million rows one by one. The exact same bottleneck happens when you wrap an indexed column inside a SQL function during your search, because transforming the column value destroys the pre-calculated sort order.
 
-## Practical Implications
+## Practical implications for production
 
-When was the last time a slow production search in your application turned out to be a sneaky leading wildcard filter? Scanning ten million rows sequentially will always degrade performance. Checking your queries for leading wildcards and function-wrapped columns is a necessary step in maintaining predictable database response times.
+When was the last time a slow production search in your application turned out to be a sneaky leading wildcard filter? Checking your queries for leading wildcards and function-wrapped columns helps prevent these expensive sequential scans.
